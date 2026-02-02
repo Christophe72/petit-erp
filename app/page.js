@@ -1,12 +1,13 @@
+import { getDictionary } from "../lib/i18n";
+
 export default function HomePage() {
+    const dict = getDictionary("fr");
+
     return (
         <main className="page">
             <header className="hero">
-                <h1>Mini-ERP PEPPOL</h1>
-                <p>
-                    Application libre (GNU GPL) pour créer et gérer vos factures,
-                    avec export PEPPOL BIS Billing 3.0 et formats classiques.
-                </p>
+                <h1>{dict.heroTitle}</h1>
+                <p>{dict.heroText}</p>
             </header>
             <section className="grid">
                 <article>
